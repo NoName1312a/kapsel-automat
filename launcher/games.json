@@ -9,6 +9,16 @@
       "pack": "KapselAutomat.pck",
       "description": "Kurbeln, Kapseln öffnen, Figuren sammeln: ein Gacha-Incremental mit vier Welten und zwölf Automaten.",
       "cover": "res://art/covers/kapsel-automat.png"
+    },
+    {
+      "id": "tight-lines",
+      "name": "Tight Lines",
+      "repo": "NoName1312a/tight-lines-releases",
+      "asset_prefix": "tight-lines-",
+      "asset_suffix": "game.zip",
+      "pack": "tight-lines.pck",
+      "description": "Online angeln vor der Küste von Florida: Fische fangen und verkaufen, Boote und Häfen freischalten, mit anderen im Clan aufs Meer.",
+      "tags": ["Early Access", "Angeln", "Online"]
     }
   ]
 }
