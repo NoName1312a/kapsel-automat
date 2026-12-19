@@ -18,7 +18,8 @@
       "asset_suffix": "game.zip",
       "pack": "tight-lines.pck",
       "description": "Online angeln vor der Küste von Florida: Fische fangen und verkaufen, Boote und Häfen freischalten, mit anderen im Clan aufs Meer.",
-      "tags": ["Early Access", "Angeln", "Online"]
+      "tags": ["Early Access", "Angeln", "Online"],
+      "account": true
     }
   ]
 }
